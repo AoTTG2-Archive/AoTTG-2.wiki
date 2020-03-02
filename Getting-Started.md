@@ -1,10 +1,10 @@
 _This page is intended for contributors_
 
 # Requirements
-Visual Studio 2019 (Latest version)
+* Visual Studio 2019 (Latest version)
 * Visual Studio Github integration (Or another git tool)
-Unity 2017.4.37f1 (Last Unity 2017 version)
-Basic knowledge of Version Control. If you are not familiar with this, please check out the Github help pages, or https://guides.github.com/introduction/flow/ is a nice read.
+* Unity 2017.4.37f1 (Last Unity 2017 version)
+* Basic knowledge of Version Control. If you are not familiar with this, please check out the Github help pages, or https://guides.github.com/introduction/flow/ is a nice read. Ask in #staff_chat for additional questions.
 
 # How Issues Work
 As a contributor, you are within a team. For Issues, this can be either the development, art or management team. The testing team only creates bug reports.
@@ -19,3 +19,14 @@ Within this repository, you cannot directly modify the master branch. Your chang
 A branch should be within the following format:
 #IssueNumber_IssueName
 Example: #3_AddNewTitanModels
+
+You can create a branch by clicking on branches. Then simply type the correct name of your branch, and click on create.
+
+# Cloning a branch & Working on your issue
+Navigate to the branch that you have just created, and click on: **Open in Visual Studio**
+This will automatically clone your branch and open it within Visual Studio.
+Depending on your Issue, you can now start working on it.
+
+Once you are done, see the next step.
+
+# Pushing changes to your branch & pull requests
