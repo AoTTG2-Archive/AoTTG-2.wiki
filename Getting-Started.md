@@ -14,7 +14,7 @@ Each issue is labeled with a team. You can filter these issues based on your tea
 # Working on an issue & Branch naming conventions
 In order to work on an issue, you must first assign it to yourself. If you are getting stuck on an issue, or need help, then assign the "Help wanted!" label.
 
-Within this repository, you cannot directly modify the master branch. Your changes can only moved into master if you have a branch, and create a pull request.
+Within this repository, you cannot directly modify the master or the development branch. Your changes can only moved into master if you have a branch, and create a pull request.
 
 A branch should be within the following format:
 #IssueNumber_IssueName
@@ -30,3 +30,6 @@ Depending on your Issue, you can now start working on it.
 Once you are done, see the next step.
 
 # Pushing changes to your branch & pull requests
+Now, commit and push your changes to the Github. You can check your branch or the #github channel to check that the changes actually occurred.
+
+Create a pull request at: https://github.com/AoTTG-2/AoTTG-2/pulls, where you pull your branch into the development branch
