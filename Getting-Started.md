@@ -1,8 +1,8 @@
 _This page is intended for contributors_
 
 # Requirements
-* Visual Studio 2019 (Latest version)
-* Visual Studio Github integration (Or another git tool)
+* [Visual Studio 2019 Community](https://visualstudio.microsoft.com/downloads/)
+* Visual Studio Github integration
 * Unity 2017.4.37f1 (Last Unity 2017 version)
 * Basic knowledge of Version Control. If you are not familiar with this, please check out the Github help pages, or https://guides.github.com/introduction/flow/ is a nice read. Ask in #staff_chat for additional questions.
 
@@ -12,7 +12,7 @@ As a contributor, you are within a team. For Issues, this can be either the deve
 Each issue is labeled with a team. You can filter these issues based on your team.
 
 # Working on an issue & Branch naming conventions
-In order to work on an issue, you must first assign it to yourself. If you are getting stuck on an issue, or need help, then assign the "Help wanted!" label.
+In order to work on an issue, you must first **assign** it to yourself. Not assigning an issue to yourself, but still working on it, can lead into two people developing the same solution. If you are getting stuck on an issue, or need help, then assign the "Help wanted!" label.
 
 Within this repository, you cannot directly modify the master or the development branch. Your changes can only moved into master if you have a branch, and create a pull request.
 
