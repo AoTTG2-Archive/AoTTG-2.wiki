@@ -75,3 +75,33 @@ Your branch is now created locally. Github does not push your changes automatica
 At the top right, click on "Publish branch", and your branch is now available on the Github for everyone.
 _You can verify this by checking Github Branches._
 
+**You can now start working on your issue.**
+
+## Committing your changes to Github
+**If you are working on LARGE issues, it's recommended that you commit your work to Github once a day. This is to ensure that your changes will not be lost in case something happens!**
+
+Now that you started working on your issue, and you are satisfied with the results, or want to push your current work for some feedback, you will have to commit these changes. Luckily for you, Github Desktop makes this very easy.
+
+Open Github Desktop again, and you now see all files that you have changed.
+![Pushing your changes](https://i.imgur.com/IHYJ9LV.png)
+
+Please review each file and see if you actually intended to change this file. All these changes will become available on your issue branch once you've committed them. If there's a file that you did not intend to change, select that file, right click and select "Discord Changes". This will undo the changes that you made to this file, and revert it back to its previous state.
+
+Once you are satisfied with the result, write a commit description which briefly describes what your changes are, and select "Commit to #ISSUENUMBER-ISSUEDESCRIPTION".
+
+Your changes are now **locally** committed, you still have to push them to the server. To do that, click on "Push Origin" at the top right, and now your changes are available on the server.
+
+## Creating a Pull Request
+Once the issue that you worked on is **done**, you must create a pull request. This can be done on the Github site itself. Go to [Pull Requests](https://github.com/AoTTG-2/AoTTG-2/pulls) and select "New Pull Request".
+You will see two branches here now:
+* **base** - This is the target branch. This is either Artists, Mappers or Development depending on your team
+* **compare** - This is your issue branch.
+
+Correctly configure base and compare, and click on Create Pull Request. A reviewer is automatically assigned, and now sit back, relax and wait for your work to get reviewed. If it gets accepted, then your changes are officially part of AoTTG 2. Wooooh!
+
+**If your pull requests states that there's a merge conflict, please contact a member of Development Team for further assistance**
+
+# The End of this Tutorial, now it's time to get started!
+Thank you for reading this wiki page. Hopefully you should have all the required knowledge for Issues, Branches and Version Control. It might seem like a lot, but believe me, this is the most efficient and communicative way we can work. Now it's your turn to get started on the issues, and good luck! 
+
+Remember, if you ever need help, just ask!
