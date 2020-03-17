@@ -18,6 +18,8 @@ Within Github, we have the following protected branches:
 ## Issue branches
 When you are working on an issue, you cannot directly commit your changes onto any of the above mentioned branches. They have protection rules, and that means that you can only get your changes into those branches by making a pull request. What a pull request does, is that you "Request" your changes to added into one of the protected branches. A pull request requires review from at least one reviewer, so this ensures that any changes you make, will always be checked and reviewed by one person.
 
+You can recognize an issue branch by this syntax: #ISSUENUMBER-ISSUEDESCRIPTION (#1-Adding-New-Titan-Hair)
+
 So, when you start working on an issue, you first need to make an **Issue Branch**. An issue branch is a copy of a protected branch. You can add all your changes in the issue branch, commit it, and then do a pull request. The reviewer may give feedback, which you have to apply, but once approved, your changes are within the protected branch.
 
 When you create an issue branch, you can copy it from a protected branch. Depending on your team, you need to:
@@ -59,4 +61,17 @@ All done? Perfect! You now have AoTTG 2 setup with Github Desktop!
 As mentioned before, we are using issue branches. This allows us to work together without being in each others way. Remember what protective branch you need for your team? Development for development team, artists for art team and mappers for mapping team.
 
 Your screen should now look like this:
+![Default Overview](https://i.imgur.com/pPR7Z2a.png)
+
+To create an issue branch:
+* Click on "Current Branch" and select the branch that your team needs.
+**Ensure that it now says: "Current Branch Artists/Mappers/Development".**
+* Click on "Current Branch Artists/Mappers/Development" again, and select "New Branch".
+* Set the branch name to: #ISSUENUMBER-ISSUEDESCRIPTION (Example: #1-Adding-new-titan-hair, Issue 1, where the Issue is about Adding new titan hair.). **Select Create Branch Based On Artists/Mappers/Development. Do not create your issue branch from master as its not up to date, and may cause serious time consuming issues for you!**
+* Verify that your issue branch has the correct name syntax, and that you create the branch based on **Artists/Mappers/Development!**
+Click on create branch.
+
+Your branch is now created locally. Github does not push your changes automatically to the server, as its by design that your changes are only available at local by default.
+At the top right, click on "Publish branch", and your branch is now available on the Github for everyone.
+_You can verify this by checking Github Branches._
 
