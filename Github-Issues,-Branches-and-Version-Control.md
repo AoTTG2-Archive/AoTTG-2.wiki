@@ -1,5 +1,5 @@
 # Welcome to the Github Issues, Branches and Version Control help page.
-This is an in depth guide, meant for contributors to the project which are not familiar with Git(hub).
+This is an in depth guide, meant for contributors to the project which are not familiar with Git(hub). **When in doubt or in need of help, ask in Discord for assistance! We're a team, and we're always prepared to help each other!**
 
 # What is Git(hub)
 Github is a version control system, which allows all contributors of AoTTG 2 to effectively collaborate and develop new features without having to worry about ruining other peoples work. Everything you release on the server, is logged by the version control. Everything can be undone, and no history can be deleted.
@@ -8,9 +8,25 @@ Github is a version control system, which allows all contributors of AoTTG 2 to 
 An issue within Github is a task that one or multiple people can work on. An issue has one or multiple [labels](https://github.com/AoTTG-2/AoTTG-2/labels). With labels we can structure all the issues we have. Keep track of their state, priority and to which team(s) the issue belongs. You can only work on an issue that is assigned to your team, if there's no issues available for your team, then please contact your team leader to discuss how else you can contribute.
 
 # Branches
-Within Github, we the following branches:
-**Master** - The master branch contains a stable and tested version of AoTTG 2. Everything that is accepted onto master will be included in the next release / update for AoTTG 2.
-**Release Candidate** (Not yet available) - Release candidate is a candidate version of AoTTG 2. Once the development branch is ready, then it will be synced with Release Candidate. Testing team will then actively test the Release Candidate. If it gets accepted, then the changes of Release Candidate get moved into master. Otherwise additional changes are required, and a new version is moved into Release Candidate.
-**Developement** - Development is the latest and most up to date version of AoTTG 2. Any development changes will be moved into the development branch.
-**Artists** - The artists branch is a special branch for the art team, where they can push their changes to.
-**Mapping** - The mapping branch is identical to Artists, but reserved for the mapping team.
+Within Github, we have the following protected branches:
+* **Master** - The master branch contains a stable and tested version of AoTTG 2. Everything that is accepted onto master will be included in the next release / update for AoTTG 2.
+* **Release Candidate** (Not yet available) - Release candidate is a candidate version of AoTTG 2. Once the development branch is ready, then it will be synced with Release Candidate. Testing team will then actively test the Release Candidate. If it gets accepted, then the changes of Release Candidate get moved into master. Otherwise additional changes are required, and a new version is moved into Release Candidate.
+* **Developement** - Development is the latest and most up to date version of AoTTG 2. Any development changes will be moved into the development branch. This branch is updated by issue branches.
+* **Artists** - The artists branch is a special branch for the art team, where they can push their changes to.
+* **Mapping** - The mapping branch is identical to Artists, but reserved for the mapping team.
+
+## Issue branches
+When you are working on an issue, you cannot directly commit your changes onto any of the above mentioned branches. They have protection rules, and that means that you can only get your changes into those branches by making a pull request. What a pull request does, is that you "Request" your changes to added into one of the protected branches. A pull request requires review from at least one reviewer, so this ensures that any changes you make, will always be checked and reviewed by one person.
+
+So, when you start working on an issue, you first need to make an **Issue Branch**. An issue branch is a copy of a protected branch. You can add all your changes in the issue branch, commit it, and then do a pull request. The reviewer may give feedback, which you have to apply, but once approved, your changes are within the protected branch.
+
+When you create an issue branch, you can copy it from a protected branch. Depending on your team, you need to:
+* **Development Team** - Can create issue branches from the **development** branch
+* **Art Team** - Can create issue branches from the **artists** branch
+* **Mapping Team** - Can create issue branches from the **mappers** branch
+
+It's very important that you create your issue branch from the right branch, or else you may work with an outdated version, and that can ultimately result into you having your work to be redone.
+
+**Github Desktop**
+_This is intended for Art Team and Mapping Team. Development Team is recommended to use Github Visual Studio, Gitbash or their own preferred Git tool_
+There's many ways on how you can work with Github. The easiest option is to install [Github Desktop](https://desktop.github.com/). It offers a GUI, and is simple to use.
