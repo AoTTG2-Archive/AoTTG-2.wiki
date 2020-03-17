@@ -27,6 +27,9 @@ When you create an issue branch, you can copy it from a protected branch. Depend
 
 It's very important that you create your issue branch from the right branch, or else you may work with an outdated version, and that can ultimately result into you having your work to be redone.
 
-**Github Desktop**
+# Git concepts
+Within Git, t
+
+# Github Desktop
 _This is intended for Art Team and Mapping Team. Development Team is recommended to use Github Visual Studio, Gitbash or their own preferred Git tool_
 There's many ways on how you can work with Github. The easiest option is to install [Github Desktop](https://desktop.github.com/). It offers a GUI, and is simple to use.
