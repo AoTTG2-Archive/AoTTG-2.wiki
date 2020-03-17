@@ -2,12 +2,11 @@ _This page is intended for contributors_
 
 # Requirements
 * [Visual Studio 2019 Community](https://visualstudio.microsoft.com/downloads/)
-* Visual Studio Github integration
-* Unity 2017.4.37f1 (Last Unity 2017 version)
+* Unity 2017.4.37f1 Personal Edition (Last Unity 2017 version)
 * Basic knowledge of Version Control. If you are not familiar with this, please check out the Github help pages, or https://guides.github.com/introduction/flow/ is a nice read. Ask in #staff_chat for additional questions.
 
 # How Issues Work
-As a contributor, you are within a team. For Issues, this can be either the development, art or management team. The testing team only creates bug reports.
+As a contributor, you are within a team. For Issues, this can be either development, art or mapping team. The testing team only creates bug reports, and management only maintains issues.
 
 Each issue is labeled with a team. You can filter these issues based on your team.
 
