@@ -27,9 +27,36 @@ When you create an issue branch, you can copy it from a protected branch. Depend
 
 It's very important that you create your issue branch from the right branch, or else you may work with an outdated version, and that can ultimately result into you having your work to be redone.
 
-# Git concepts
-Within Git, t
-
 # Github Desktop
 _This is intended for Art Team and Mapping Team. Development Team is recommended to use Github Visual Studio, Gitbash or their own preferred Git tool_
+
+## Git concepts
+Within Git, there's four key terms that you have to remember:
+* **Fetch Origin** - With Fetch you can get information about the latest commits to the branches. Your local system does know that the branches exist, but it doesn't automatically refresh that information. Perhaps the information is outdated already. As a good practice, click on "Fetch Origin" every time you want to start working on AoTTG 2.
+* **Clone** - With cloning you download a branch on your own machine. 
+* **Pull** - Get incoming commits from a branch
+* **Push** - Push your commits to the server
+
 There's many ways on how you can work with Github. The easiest option is to install [Github Desktop](https://desktop.github.com/). It offers a GUI, and is simple to use.
+
+Once the download is complete, install the program and run it. You are asked to login, so login with your Github credentials. Now that you are logged in, follow the magic screenshots.
+
+## Cloning the Repository
+Find the AoTTG-2 repository within Github Desktop, and click on Clone
+![Cloning the Repository](https://i.imgur.com/4fYyFcQ.png)
+
+A popup will appear which shows:
+This url: https://github.com/AoTTG-2/AoTTG-2.git
+Then change the installation path to your preference, and click on Clone.
+
+Github Desktop will now clone the repository to your system. Depending on your internet speed, this may take a few minutes. Grab a coffee, chocolate milk or tea, and get yourself a cookie. It's important to take sufficient breaks.
+
+A popup may appear which states that this repository uses Git-LFS. LFS stands for Large File Transfer. If this popup appears, please click on initialize Git LFS. This significantly reduces the repository size, as Git will compress Large files.
+
+All done? Perfect! You now have AoTTG 2 setup with Github Desktop!
+
+## Creating an Issue Branch
+As mentioned before, we are using issue branches. This allows us to work together without being in each others way. Remember what protective branch you need for your team? Development for development team, artists for art team and mappers for mapping team.
+
+Your screen should now look like this:
+
