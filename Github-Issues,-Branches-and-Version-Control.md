@@ -1,6 +1,8 @@
 # Welcome to the Github Issues, Branches and Version Control help page.
 This is an in depth guide, meant for contributors to the project which are not familiar with Git(hub). **When in doubt or in need of help, ask in Discord for assistance! We're a team, and we're always prepared to help each other!**
 
+**If you do not have a Github account, or aren't added in a Github team, then contact Lithrun on Discord to add you.**
+
 # What is Git(hub)
 Github is a version control system, which allows all contributors of AoTTG 2 to effectively collaborate and develop new features without having to worry about ruining other peoples work. Everything you release on the server, is logged by the version control. Everything can be undone, and no history can be deleted.
 
