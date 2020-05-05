@@ -4,6 +4,7 @@ _This page is intended for contributors_
 * [Visual Studio 2019 Community](https://visualstudio.microsoft.com/downloads/)
 * Unity 2017.4.39f1 Personal Edition (Lastest Unity 2017 version)
 * Basic knowledge of Version Control. If you are not familiar with this, please check out the Github help pages, or https://guides.github.com/introduction/flow/ is a nice read. Ask in #staff_chat for additional questions.
+* Git Tool which supports Large File Transfer (LFS)
 
 # How Issues Work
 As a contributor, you are within a team. For Issues, this can be either development, art or mapping team. The testing team only creates bug reports, and management only maintains issues.
