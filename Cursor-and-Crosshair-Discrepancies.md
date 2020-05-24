@@ -22,7 +22,7 @@ Cursor and crosshair behaviour when playing the game.
 4. Create Game
 5. Start Server
 6. Cursor doesn't disappear
-7. You can't move around as a spectator
+7. You can move around as a spectator with QWEASD, but you can't rotate the camera
 8. It doesn't say "PRESS 1 TO ENTER GAME"
 9. Opens a menu to let you spawn in as one of three different classes
 10. Spawning in, the cursor disappears, but the crosshair is visible
