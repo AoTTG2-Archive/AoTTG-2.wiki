@@ -56,3 +56,15 @@ The cursor should be locked again when the window is in focus
 7. Open the menu again
 8. Quit
 9. Cursor is still locked, so menu is unusable
+
+# Use case #3
+
+## RCFinal
+1. Join a server
+2. Spawn as a titan
+3. The crosshair is invisible
+
+## AoTTG-2
+1. Join a server
+2. Spawn as a titan
+3. The crosshair is visible
