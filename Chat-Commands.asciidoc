@@ -1,0 +1,28 @@
+# AoTTG 2 Chat Commands
+
+***
+* /cloth                   - Debug message for cloth
+* /aso [kdr]               - KDR persist on DC enable/disable
+* /pause                   - Pause Game
+* /unpause                 - Unpause Game
+* /checklevel              - Output name of current level
+* /isrc                    - Output if RC
+* /ignorelist              - Output ignore list
+* /room [max | time] {int} - Set room max players or add time to clock
+* /resetkd                 - Reset your KDR
+* /resetkdall              - Reset everyones KDR
+* /pm {playerName}         - PM player
+* /team {0 | 1 | 2}        - Switch team
+* /restart                 - Restart server
+* /specmode                - Enter/Exit spectator mode
+* /fov {int}               - Change fov
+* /colliders               - Output number of Titan collisions
+* /spectate {playerId}     - Spectate player
+* /revive {playerId}       - Revive player
+* /reviveall               - Revive all players on server
+* /unban {playerId}        - Unban player from server
+* /rules                   - Output server rules
+* /kick {playerId}         - Kick player
+* /ban {playerId}          - Ban player
+* /banlist                 - Output list of banned players
+* /clear                   - Clear chat history
