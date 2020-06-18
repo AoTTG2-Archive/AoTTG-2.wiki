@@ -1,6 +1,5 @@
 # AoTTG 2 Chat Commands
 
-***
 * /cloth                   - Debug message for cloth
 * /aso [kdr]               - KDR persist on DC enable/disable
 * /pause                   - Pause Game
