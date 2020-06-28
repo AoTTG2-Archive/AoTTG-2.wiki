@@ -2,9 +2,11 @@ _This page is intended for contributors_
 
 # Requirements
 * [Visual Studio 2019 Community](https://visualstudio.microsoft.com/downloads/)
-* Unity 2017.4.40 Personal Edition (Lastest Unity 2017 version)
+* Unity 2017.4.40 Personal Edition (Latest Unity 2017 version)
 * Basic knowledge of Version Control. If you are not familiar with this, please check out the Github help pages, or https://guides.github.com/introduction/flow/ is a nice read. Ask in #staff_chat for additional questions.
 * Git Tool which supports Large File Transfer (LFS)
+
+### Development Team only:
 * [.NET Framework 4.6 SDK](https://dotnet.microsoft.com/download/visual-studio-sdks) (Select "Developer Pack")
 
 # How Issues Work
