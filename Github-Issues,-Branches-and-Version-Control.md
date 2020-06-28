@@ -11,11 +11,9 @@ An issue within Github is a task that one or multiple people can work on. An iss
 
 # Branches
 Within Github, we have the following protected branches:
-* **Master** - The master branch contains a stable and tested version of AoTTG 2. Everything that is accepted onto master will be included in the next release / update for AoTTG 2.
+* **Master** (Not yet available) - The master branch contains a stable and tested version of AoTTG 2. Everything that is accepted onto master will be included in the next release / update for AoTTG 2.
 * **Release Candidate** (Not yet available) - Release candidate is a candidate version of AoTTG 2. Once the development branch is ready, then it will be synced with Release Candidate. Testing team will then actively test the Release Candidate. If it gets accepted, then the changes of Release Candidate get moved into master. Otherwise additional changes are required, and a new version is moved into Release Candidate.
 * **Developement** - Development is the latest and most up to date version of AoTTG 2. Any development changes will be moved into the development branch. This branch is updated by issue branches.
-* **Artists** - The artists branch is a special branch for the art team, where they can push their changes to.
-* **Mapping** - The mapping branch is identical to Artists, but reserved for the mapping team.
 
 ## Issue branches
 When you are working on an issue, you cannot directly commit your changes onto any of the above mentioned branches. They have protection rules, and that means that you can only get your changes into those branches by making a pull request. What a pull request does, is that you "Request" your changes to added into one of the protected branches. A pull request requires review from at least one reviewer, so this ensures that any changes you make, will always be checked and reviewed by one person.
@@ -24,12 +22,7 @@ You can recognize an issue branch by this syntax: #ISSUENUMBER-ISSUEDESCRIPTION 
 
 So, when you start working on an issue, you first need to make an **Issue Branch**. An issue branch is a copy of a protected branch. You can add all your changes in the issue branch, commit it, and then do a pull request. The reviewer may give feedback, which you have to apply, but once approved, your changes are within the protected branch.
 
-When you create an issue branch, you can copy it from a protected branch. Depending on your team, you need to:
-* **Development Team** - Can create issue branches from the **development** branch
-* **Art Team** - Can create issue branches from the **artists** branch
-* **Mapping Team** - Can create issue branches from the **mappers** branch
-
-It's very important that you create your issue branch from the right branch, or else you may work with an outdated version, and that can ultimately result into you having your work to be redone.
+It's very important that you create your issue branch from the development branch, or else you may work with an outdated version, and that can ultimately result into you having your work to be redone.
 
 # Github Desktop
 _This is intended for Art Team and Mapping Team. Development Team is recommended to use Github Visual Studio, Gitbash or their own preferred Git tool_
@@ -67,14 +60,14 @@ Your screen should now look like this:
 
 To create an issue branch:
 * Click on "Current Branch" and select the branch that your team needs.
-**Ensure that it now says: "Current Branch Artists/Mappers/Development".**
-* Click on "Current Branch Artists/Mappers/Development" again, and select "New Branch".
+**Ensure that it now says: "Current Branch Development".**
+* Click on "Current Branch Development" again, and select "New Branch".
 * Set the branch name to: #ISSUENUMBER-ISSUEDESCRIPTION (Example: #1-Adding-new-titan-hair, Issue 1, where the Issue is about Adding new titan hair.). **Select Create Branch Based On Artists/Mappers/Development. Do not create your issue branch from master as its not up to date, and may cause serious time consuming issues for you!**
-* Verify that your issue branch has the correct name syntax, and that you create the branch based on **Artists/Mappers/Development!**
+* Verify that your issue branch has the correct name syntax, and that you create the branch based on **Development!**
 Click on create branch.
 
 Your branch is now created locally. Github does not push your changes automatically to the server, as its by design that your changes are only available at local by default.
-At the top right, click on "Publish branch", and your branch is now available on the Github for everyone.
+At the top right, click on "Publish branch", and your branch is now available on the Github for everyone. If you cannot publish your branch, please contact your team manager.
 _You can verify this by checking Github Branches._
 
 **You can now start working on your issue.**
@@ -96,7 +89,7 @@ Your changes are now **locally** committed, you still have to push them to the s
 ## Creating a Pull Request
 Once the issue that you worked on is **done**, you must create a pull request. This can be done on the Github site itself. Go to [Pull Requests](https://github.com/AoTTG-2/AoTTG-2/pulls) and select "New Pull Request".
 You will see two branches here now:
-* **base** - This is the target branch. This is either Artists, Mappers or Development depending on your team
+* **base** - This is the target branch. This should always be development
 * **compare** - This is your issue branch.
 
 Correctly configure base and compare, and click on Create Pull Request. A reviewer is automatically assigned, and now sit back, relax and wait for your work to get reviewed. If it gets accepted, then your changes are officially part of AoTTG 2. Wooooh!
