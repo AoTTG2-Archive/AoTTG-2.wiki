@@ -1,0 +1,8 @@
+## Basics
+* [Getting Started](https://github.com/AoTTG-2/AoTTG-2/wiki/Getting-Started)
+* [Github Introduction](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Issues,-Branches-and-Version-Control)
+
+## Advanced
+This section is only intended for the Development Team
+* [Creating a new Build](https://github.com/AoTTG-2/AoTTG-2/wiki/How-to-create-a-new-testing-build)
+* [Photon Server](https://github.com/AoTTG-2/AoTTG-2/wiki/Photon-Server)
