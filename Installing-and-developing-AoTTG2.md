@@ -1,4 +1,3 @@
-## Installing and developing AoTTG2
 _This page is only intended for developers_
 
 Before continuing, assure that you have read:
@@ -67,3 +66,14 @@ You have now created an issue branch. Don't forget to publish the branch!
 You have now switched to another issue branch.
 
 ## Opening AoTTG2 in the Unity Editor
+1. Open your Unity Hub
+2. Select "Add"
+3. Select the correct path to the project
+4. Select unity version "2017.4.40"
+
+Now, open AoTTG2 in Unity by clicking on the newly added project from the Unity hub. It might take several minutes to load the project.
+
+5. Select the AoTTG2.unity scene located inside the Assets folder.
+6. Click on the Play button in the editor
+
+If you followed all these steps correctly. Then you can now run AoTTG2 and start developing!
