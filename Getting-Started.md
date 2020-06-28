@@ -5,6 +5,7 @@ _This page is intended for contributors_
 * Unity 2017.4.40 Personal Edition (Lastest Unity 2017 version)
 * Basic knowledge of Version Control. If you are not familiar with this, please check out the Github help pages, or https://guides.github.com/introduction/flow/ is a nice read. Ask in #staff_chat for additional questions.
 * Git Tool which supports Large File Transfer (LFS)
+* [.NET Framework 4.6 SDK](https://dotnet.microsoft.com/download/visual-studio-sdks) (Select "Developer Pack")
 
 # How Issues Work
 As a contributor, you are within a team. For Issues, this can be either development, art or mapping team. The testing team only creates bug reports, and management only maintains issues.
