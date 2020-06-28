@@ -24,4 +24,5 @@
 * /kick {playerId}              - Kick player
 * /ban {playerId} [Message]     - Ban player
 * /banlist                      - Output list of banned players
-* /clear                        - Clear chat history
+* /clear                        - Clear chat history (locally)
+* /clearall                     - Clear chat history (for everyone on the server)
