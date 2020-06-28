@@ -22,6 +22,6 @@
 * /unban {playerId}             - Unban player from server
 * /rules                        - Output server rules
 * /kick {playerId}              - Kick player
-* /ban {playerId}               - Ban player
+* /ban {playerId} [Message]     - Ban player
 * /banlist                      - Output list of banned players
 * /clear                        - Clear chat history
