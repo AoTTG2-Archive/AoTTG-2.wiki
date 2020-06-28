@@ -5,6 +5,7 @@ Before continuing, assure that you have read:
 * [Getting Started](https://github.com/AoTTG-2/AoTTG-2/wiki/Getting-Started)
 * [Github Introduction](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Issues,-Branches-and-Version-Control)
 * You are part of the AoTTG2 development team on Github
+* Please use the English language for your Visual Studio and Unity Editor, so other developers are able to assist you if needed
 
 Once you have done above, then let's get started.
 
@@ -39,11 +40,30 @@ This is purely optional, but some recommendations:
 2. Under repository location, enter: https://github.com/AoTTG-2/AoTTG-2.git
 3. Choose a location where you want to have the project installed
 4. Select "Clone"
+5. After the cloning is done, assure that you are using the "AoTTG-2.sln"
 
 Your Visual Studio will now clone the entire project. Once this is done, you have installed the AoTTG2 development environments correctly.
 
 ## Creating and Switching to your issue branch in Visual Studio
 
-By default, you are within the development branch. Because of various reasons, nobody has permissions to directly commit towards this branch, which is why we are using issue branches.
+By default, you are within the development branch. Because of various reasons, nobody has permissions to directly commit towards this branch, which is why we are using issue branches. **Assure that you do git fetch (Team Explorer > Sync > Fetch) first!**
 
 ### Creating a new Issue Branch in Visual Studio
+1. Open the Team Explorer (View > Team Explorer)
+2. Select branches
+3. Select "Create new branch"
+4. Enter the issue branch name following the naming convention
+**5. Assure that you base this new branch off "origin/developement"!**
+6. Click on "Create Branch"
+
+You have now created an issue branch. Don't forget to publish the branch!
+
+### Switching to another Issue Branch in Visual Studio
+1. Open the Team Explorer (View > Team Explorer)
+2. Select branches
+3. Open the "remotes/origin" folder
+4. Find the issue branch you are looking for, and double click on it
+
+You have now switched to another issue branch.
+
+## Opening AoTTG2 in the Unity Editor
