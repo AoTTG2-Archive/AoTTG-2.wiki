@@ -10,7 +10,7 @@
 * /room [max | time] {int}      - Set room max players or add time to clock
 * /resetkd                      - Reset your KDR
 * /resetkdall                   - Reset everyones KDR
-* /pm {playerName} [Message]    - PM player
+* /pm {playerId} [Message]      - PM player
 * /team {none | cyan | magenta} - Switch team
 * /restart                      - Restart server
 * /specmode                     - Enter/Exit spectator mode
