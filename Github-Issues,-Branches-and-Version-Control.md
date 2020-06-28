@@ -53,7 +53,7 @@ A popup may appear which states that this repository uses Git-LFS. LFS stands fo
 All done? Perfect! You now have AoTTG 2 setup with Github Desktop!
 
 ## Creating an Issue Branch
-As mentioned before, we are using issue branches. This allows us to work together without being in each others way. Remember what protective branch you need for your team? Development for development team, artists for art team and mappers for mapping team.
+As mentioned before, we are using issue branches. This allows us to work together without being in each others way.
 
 Your screen should now look like this:
 ![Default Overview](https://i.imgur.com/pPR7Z2a.png)
@@ -62,7 +62,7 @@ To create an issue branch:
 * Click on "Current Branch" and select the branch that your team needs.
 **Ensure that it now says: "Current Branch Development".**
 * Click on "Current Branch Development" again, and select "New Branch".
-* Set the branch name to: #ISSUENUMBER-ISSUEDESCRIPTION (Example: #1-Adding-new-titan-hair, Issue 1, where the Issue is about Adding new titan hair.). **Select Create Branch Based On Artists/Mappers/Development. Do not create your issue branch from master as its not up to date, and may cause serious time consuming issues for you!**
+* Set the branch name to: #ISSUENUMBER-ISSUEDESCRIPTION (Example: #1-Adding-new-titan-hair, Issue 1, where the Issue is about Adding new titan hair.). **Select Create Branch Based On Development!**
 * Verify that your issue branch has the correct name syntax, and that you create the branch based on **Development!**
 Click on create branch.
 
