@@ -5,6 +5,7 @@ Before continuing, assure that you have read:
 * [Github Introduction](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Issues,-Branches-and-Version-Control)
 * You are part of the AoTTG2 development team on Github
 * Please use the English language for your Visual Studio and Unity Editor, so other developers are able to assist you if needed
+* Have installed [Git LFS](https://git-lfs.github.com/)
 
 Once you have done above, then let's get started.
 
