@@ -7,3 +7,4 @@ This section is only intended for the Development Team
 * [Setup](https://github.com/AoTTG-2/AoTTG-2/wiki/Installing-and-developing-AoTTG2)
 * [Creating a new Build](https://github.com/AoTTG-2/AoTTG-2/wiki/How-to-create-a-new-testing-build)
 * [Photon Server](https://github.com/AoTTG-2/AoTTG-2/wiki/Photon-Server)
+* [Checklist](https://github.com/AoTTG-2/AoTTG-2/wiki/Daily-Checklist)
