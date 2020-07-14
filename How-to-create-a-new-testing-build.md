@@ -4,7 +4,6 @@ _This page is intended for Development Team only_
 
 Before creating a build, assure that you comply with the following:
 * You have synced your branch with the **latest** version of development. You can check this by merging origin/development into your issue branch
-* Changed FengGameManagerMKII.Version to your issue number. For instance you are working on Issue 123, so you will rename the variable to "Alpha-Issue123".
 * Assure that you have installed the "Mac Build Support" module for your Unity. You can check this by opening Unity hub, go to installs, click on "Add Modules" and see if Mac Build Support is installed.
 
 # Creating a build
