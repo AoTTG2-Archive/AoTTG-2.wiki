@@ -3,11 +3,12 @@
 * [Github Basics](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
 * [Troubleshooting](https://github.com/AoTTG-2/AoTTG-2/wiki/Troubleshooting)
 
-## Intermediate
+## Community
 * [AoTTG2 Legacy Map Converter](https://github.com/AoTTG-2/AoTTG-2/wiki/AoTTG2-Legacy-Map-Converter-Tool)
 
-## Advanced
-This section is only intended for the Development Team
+## Contributors
+
+## Development Team
 * [Setup](https://github.com/AoTTG-2/AoTTG-2/wiki/Installing-and-developing-AoTTG2)
 * [Learning](https://github.com/AoTTG-2/AoTTG-2/wiki/Dev-Squad-Learning-Platform)
 * [Pull Request Checklist](https://github.com/AoTTG-2/AoTTG-2/wiki/Pull-Request-Checklist)
