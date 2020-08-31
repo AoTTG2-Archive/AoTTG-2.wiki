@@ -72,6 +72,13 @@ _You can verify this by checking Github Branches._
 
 **You can now start working on your issue.**
 
+## Switching branches
+Sometimes you are required to change branches if you are starting to work on a different issue.
+
+1. Click on Fetch Origin to get the latest branches
+2. Click on "Current Branch"
+3. Select the branch that you want to switch to. Assure that it starts with `origin/`
+
 ## Committing your changes to Github
 **If you are working on LARGE issues, it's recommended that you commit your work to Github once a day. This is to ensure that your changes will not be lost in case something happens!**
 
