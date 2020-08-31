@@ -1,5 +1,5 @@
 # Requirements
-* Unity 2017.4.40 Personal Edition (Latest Unity 2017 version)
+* [Unity 2017.4.40 Personal Edition](https://download.unity3d.com/download_unity/6e14067f8a9a/UnityDownloadAssistant-2017.4.40f1.exe)
 * [Github Basics](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
 
 ### Development Team only:
