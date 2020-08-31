@@ -1,5 +1,3 @@
-_This page is intended for contributors_
-
 # Requirements
 * Unity 2017.4.40 Personal Edition (Latest Unity 2017 version)
 * Basic knowledge of Version Control. If you are not familiar with this, please check out the Github help pages, or https://guides.github.com/introduction/flow/ is a nice read. Ask in #staff_chat for additional questions.
