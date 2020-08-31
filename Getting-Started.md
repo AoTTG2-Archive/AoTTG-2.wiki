@@ -2,7 +2,7 @@
 * [Unity 2017.4.40 Personal Edition](https://download.unity3d.com/download_unity/6e14067f8a9a/UnityDownloadAssistant-2017.4.40f1.exe)
 * [Github Basics](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
 
-### Development Team only:
+### Development Team only
 * [.NET Framework 4.6 SDK](https://dotnet.microsoft.com/download/visual-studio-sdks) (Select "Developer Pack")
 * [Visual Studio 2019 Community](https://visualstudio.microsoft.com/downloads/)
 
