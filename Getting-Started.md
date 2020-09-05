@@ -1,5 +1,5 @@
 # Requirements
-* [Unity 2017.4.40 Personal Edition](https://download.unity3d.com/download_unity/6e14067f8a9a/UnityDownloadAssistant-2017.4.40f1.exe)
+* [Unity 2020.1.X (Latest) Personal Edition](https://unity3d.com/get-unity/download)
 * [Github Basics](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
 
 ### Development Team only
