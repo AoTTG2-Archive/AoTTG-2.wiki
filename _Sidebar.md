@@ -8,6 +8,9 @@
 
 ## Contributors
 
+## Art Team
+* [Uploading Assets](https://github.com/AoTTG-2/AoTTG-2/wiki/Uploading-Assets-to-Github)
+
 ## Development Team
 * [Setup](https://github.com/AoTTG-2/AoTTG-2/wiki/Installing-and-developing-AoTTG2)
 * [Learning](https://github.com/AoTTG-2/AoTTG-2/wiki/Dev-Squad-Learning-Platform)
