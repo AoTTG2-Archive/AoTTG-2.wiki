@@ -15,7 +15,7 @@ Once you have done above, then let's get started.
 3. Select Individual components.
 
 Assure that you have at least installed the following:
-* .NET Framework 4.6 targeting pack
+* .NET Framework 4.7.2 targeting pack
 * Github Extension for Visual Studio
 * Live Share
 * Visual Studio Tools for Unity
