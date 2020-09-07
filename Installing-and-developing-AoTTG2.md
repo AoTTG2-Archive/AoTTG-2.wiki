@@ -31,7 +31,7 @@ This is purely optional, but some recommendations:
 
 1. Open Unity Hub
 2. Click on Installs
-3. Select your Unity 2017.4.40 installation, and select "Add Modules"
+3. Select your Unity 2020.1.X installation, and select "Add Modules"
 4. Assure that Mac Build Support is installed
 
 ## Cloning AoTTG2 to your Visual Studio
