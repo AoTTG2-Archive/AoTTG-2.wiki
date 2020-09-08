@@ -1,6 +1,11 @@
-# Checklist
+# Cheatsheet
 
 This is a handy reference for Developers.
+
+## Documentation
+- [PUN](https://doc.photonengine.com/en-us/pun/v1)
+- [Unity](https://docs.unity3d.com/2020.1/Documentation/Manual/index.html)
+- [C# 7.3](https://docs.microsoft.com/en-us/dotnet/csharp/)
 
 ## Starting a new issue
 - Assign yourself to the issue
