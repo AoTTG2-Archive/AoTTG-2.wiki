@@ -14,7 +14,7 @@
 ## Development Team
 * [Setup](https://github.com/AoTTG-2/AoTTG-2/wiki/Installing-and-developing-AoTTG2)
 * [Learning](https://github.com/AoTTG-2/AoTTG-2/wiki/Dev-Squad-Learning-Platform)
-* [Pull Request Checklist](https://github.com/AoTTG-2/AoTTG-2/wiki/Pull-Request-Checklist)
+* [Cheatsheet](https://github.com/AoTTG-2/AoTTG-2/wiki/Cheatsheet)
 * [Creating a new Build](https://github.com/AoTTG-2/AoTTG-2/wiki/How-to-create-a-new-testing-build)
 * [Photon Server](https://github.com/AoTTG-2/AoTTG-2/wiki/Photon-Server)
 * [Checklist](https://github.com/AoTTG-2/AoTTG-2/wiki/Daily-Checklist)
