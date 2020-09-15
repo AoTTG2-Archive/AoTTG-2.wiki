@@ -25,4 +25,3 @@ This is a handy reference for Developers.
 
 ## Pull Request
 - Did the Sonarcloud build pass? If there's any issues, you must resolve them beforehand.
-- [Create builds for testing team](https://github.com/AoTTG-2/AoTTG-2/wiki/How-to-create-a-new-testing-build)
