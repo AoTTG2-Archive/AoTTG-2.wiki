@@ -9,3 +9,9 @@ Once you have installed Git LFS, clone the repository again as described [here](
 
 ## Visual Studio returns a lot of exceptions upon opening the solution for the first time
 This is caused when your solution projects aren't correctly configured. Unity automatically generates these for you. To resolve the issue, open the project in Unity. The solution will no longer throw exceptions.
+
+## Failed to load Window Layout
+1. Close Unity
+2. Delete: AppData\Roaming\Unity\Editor-5.x\Preferences\Layouts\default\LastLayout.dwlt
+3. Delete "CurrentLayout.dwlt" inside the Library folder of the AoTTG2 project
+4. Open Unity again, and the error message should be gone
