@@ -13,8 +13,8 @@
 
 ## Development Team
 * [Setup](https://github.com/AoTTG-2/AoTTG-2/wiki/Installing-and-developing-AoTTG2)
+* [Conventions](https://github.com/AoTTG-2/AoTTG-2/wiki/Code-&-Style-Conventions)
 * [Learning](https://github.com/AoTTG-2/AoTTG-2/wiki/Dev-Squad-Learning-Platform)
 * [Cheatsheet](https://github.com/AoTTG-2/AoTTG-2/wiki/Cheatsheet)
 * [Creating a new Build](https://github.com/AoTTG-2/AoTTG-2/wiki/How-to-create-a-new-testing-build)
 * [Photon Server](https://github.com/AoTTG-2/AoTTG-2/wiki/Photon-Server)
-* [Conventions](https://github.com/AoTTG-2/AoTTG-2/wiki/Code-&-Style-Conventions)
