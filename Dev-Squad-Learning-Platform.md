@@ -6,7 +6,7 @@ For those who want to improve their developer skills on a professional level, yo
 
 **Unity Basics**
 
-You can follow various free courses at [Unity's official platform](https://unity.com/learn). Please keep in mind that we are using Unity 2017 for AoTTG2, so you should look up courses that match that version.
+You can follow various free courses at [Unity's official platform](https://unity.com/learn). Please keep in mind that we are using Unity 2020 for AoTTG2, so you should look up courses that match that version.
 
 **Maintainability**
 
