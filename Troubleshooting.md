@@ -12,6 +12,18 @@ This is caused when your solution projects aren't correctly configured. Unity au
 
 ## Failed to load Window Layout
 1. Close Unity
-2. Delete: AppData\Roaming\Unity\Editor-5.x\Preferences\Layouts\default\LastLayout.dwlt
+2. Delete LastLayout.dwlt.
+    Windows: AppData\Roaming\Unity\Editor-5.x\Preferences\Layouts\default\LastLayout.dwlt
+    MacOSX: ~/Library/Preferences/Unity/Editor-5.x/Layouts/LastLayout.dwlt
 3. Delete "CurrentLayout.dwlt" inside the Library folder of the AoTTG2 project
 4. Open Unity again, and the error message should be gone
+
+If that doesn't work try this (works for 2020.x versions:
+1. Press [Load Default Layout]
+2. Unity copies the correct default layout to CurrentLayout-default.dwlt
+3. Unity complains that it still cannot load the layout
+4. Copy the now correct CurrentLayout-default.dwlt somewhere
+5. Press Quit
+6. Unity corrupts the file during quitting
+7. Copy back the correct CurrentLayout-default.dwlt
+8. Start Unity again
