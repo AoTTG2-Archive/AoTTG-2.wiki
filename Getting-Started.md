@@ -3,7 +3,7 @@
 * [Github Basics](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
 
 ### Development Team only
-* [.NET Framework 4.6 SDK](https://dotnet.microsoft.com/download/visual-studio-sdks) (Select "Developer Pack")
+* [.NET Framework 4.7.2 SDK](https://dotnet.microsoft.com/download/visual-studio-sdks) (Select "Developer Pack")
 * [Visual Studio 2019 Community](https://visualstudio.microsoft.com/downloads/)
 
 # Contributor Flow
