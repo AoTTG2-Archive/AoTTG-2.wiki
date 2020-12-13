@@ -5,6 +5,7 @@
 ### Development Team only
 * [.NET Framework 4.7.2 SDK](https://dotnet.microsoft.com/download/visual-studio-sdks) (Select "Developer Pack")
 * [Visual Studio 2019 Community](https://visualstudio.microsoft.com/downloads/)
+* [Git LFS](https://git-lfs.github.com/)
 
 # Contributor Flow
 
