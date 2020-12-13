@@ -1,5 +1,5 @@
 # Requirements
-* [Unity 2020.1.6 Personal Edition](https://unity3d.com/unity/whats-new/2020.1.6)
+* [Unity 2020.1.17 Personal Edition](https://unity3d.com/unity/whats-new/2020.1.17)
 * [Github Basics](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
 
 ### Development Team only
