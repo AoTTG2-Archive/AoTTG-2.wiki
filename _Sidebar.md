@@ -6,7 +6,8 @@
 ## Community
 * [AoTTG2 Legacy Map Converter](https://github.com/AoTTG-2/AoTTG-2/wiki/AoTTG2-Legacy-Map-Converter-Tool)
 
-## Contributors
+## Mapping Team
+* [GameObject to Prefab Tool](https://github.com/AoTTG-2/AoTTG-2/wiki/GameObject-to-Prefab-Converter)
 
 ## Art Team
 * [Uploading Assets](https://github.com/AoTTG-2/AoTTG-2/wiki/Uploading-Assets-to-Github)
