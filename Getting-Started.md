@@ -1,7 +1,7 @@
 # Requirements
 * [Unity 2020.2.5 Personal Edition](https://unity3d.com/unity/whats-new/2020.2.5)
 * [Github Basics](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
-* [Git] (https://git-scm.com/downloads)
+* [Git](https://git-scm.com/downloads)
 
 ### Development Team only
 * [.NET Framework 4.7.2 SDK](https://dotnet.microsoft.com/download/visual-studio-sdks) (Select "Developer Pack")
