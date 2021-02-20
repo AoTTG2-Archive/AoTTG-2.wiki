@@ -103,7 +103,7 @@ Correctly configure base and compare, and click on Create Pull Request. A review
 
 **If your pull requests states that there's a merge conflict, please contact a member of Development Team for further assistance**
 
-## Merging Development into your branch
+## Updating your branch
 During the development of AoTTG2, changes are frequently made. Sometimes you are required to upgrade your branch with `origin/development`. This branch is the latest version of AoTTG2.
 
 In order to merge `origin/development` into your branch:
