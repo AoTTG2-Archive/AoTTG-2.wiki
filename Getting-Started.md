@@ -1,10 +1,11 @@
 # Requirements
-* [Unity 2020.1.17 Personal Edition](https://unity3d.com/unity/whats-new/2020.1.17)
+* [Unity 2020.2.5 Personal Edition](https://unity3d.com/unity/whats-new/2020.2.5)
 * [Github Basics](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
 
 ### Development Team only
 * [.NET Framework 4.7.2 SDK](https://dotnet.microsoft.com/download/visual-studio-sdks) (Select "Developer Pack")
 * [Visual Studio 2019 Community](https://visualstudio.microsoft.com/downloads/)
+* [Git] (https://git-scm.com/downloads)
 * [Git LFS](https://git-lfs.github.com/)
 
 # Contributor Flow
