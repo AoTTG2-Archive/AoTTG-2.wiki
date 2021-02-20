@@ -103,6 +103,17 @@ Correctly configure base and compare, and click on Create Pull Request. A review
 
 **If your pull requests states that there's a merge conflict, please contact a member of Development Team for further assistance**
 
+## Merging Development into your branch
+During the development of AoTTG2, changes are frequently made. Sometimes you are required to upgrade your branch with `origin/development`. This branch is the latest version of AoTTG2.
+
+In order to merge `origin/development` into your branch:
+- In Github Desktop, click on "branch"
+- Select "Update from Development" (Ctrl + Shift + U)
+![](https://i.imgur.com/zarHWLF.png)
+
+Your branch is now up to date with development, and thus you are using the latest version of AoTTG2!
+_If your branch hasn't been updated with development for a while (+1 week), then there might be merge conflicts. Either resolve these yourself, or contact the development team for assistance_
+
 # The End of this Tutorial, now it's time to get started!
 Thank you for reading this wiki page. Hopefully you should have all the required knowledge for Issues, Branches and Version Control. It might seem like a lot, but believe me, this is the most efficient and communicative way we can work. Now it's your turn to get started on the issues, and good luck! 
 
