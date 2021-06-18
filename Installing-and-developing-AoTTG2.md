@@ -54,7 +54,7 @@ By default, you are within the development branch. Because of various reasons, n
 2. Select branches
 3. Select "Create new branch"
 4. Enter the issue branch name following the naming convention
-**5. Assure that you base this new branch off "origin/developement"!**
+5. **Assure that you base this new branch off "origin/developement"!**
 6. Click on "Create Branch"
 
 You have now created an issue branch. Don't forget to publish the branch!
