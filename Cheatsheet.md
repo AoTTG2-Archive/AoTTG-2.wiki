@@ -8,6 +8,7 @@ This is a handy reference for Developers.
 - [C# 7.3](https://docs.microsoft.com/en-us/dotnet/csharp/)
 
 ## Starting a new issue
+- Before you start with a new issue, see if you can help out another developer
 - Assign yourself to the issue
 - Git Fetch
 - Create a new branch based on origin/development. Assure that the name complies with our branch naming convention (#number-description, i.e. #1-adding-new-titans)
