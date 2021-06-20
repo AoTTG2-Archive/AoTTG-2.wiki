@@ -19,8 +19,8 @@ New text that is introduced MUST be localized. For localization we use [Unity's 
 For runtime localization you can use the convenient static class named [Localization](https://aottg-2.github.io/AoTTG-2/api/Assets.Scripts.Services.Localization.html).
 
 ### Compile time
-Compile time localization can conviently be done by adding a "Localize String Event" component to the UI.
-
+Compile time localization can conveniently be done by adding a "Localize String Event" component to the UI.
+![](https://i.imgur.com/TZ1KKZC.png)
 
 ## Comments
 
