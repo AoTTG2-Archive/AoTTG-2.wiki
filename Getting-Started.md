@@ -1,5 +1,5 @@
 # Requirements
-* [Unity 2020.2.5 Personal Edition](https://unity3d.com/unity/whats-new/2020.2.5)
+* [Unity](https://unity3d.com/get-unity/download/archive) Check the current version [HERE](https://github.com/AoTTG-2/AoTTG-2/blob/development/ProjectSettings/ProjectVersion.txt)
 * [Github Basics](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
 * [Git](https://git-scm.com/downloads)
 
