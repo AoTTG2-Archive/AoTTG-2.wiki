@@ -2,7 +2,7 @@ _This page is only intended for developers_
 
 Before continuing, assure that you have read:
 * [Getting Started](https://github.com/AoTTG-2/AoTTG-2/wiki/Getting-Started)
-* [Github Introduction](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Issues,-Branches-and-Version-Control)
+* [Github Introduction](https://github.com/AoTTG-2/AoTTG-2/wiki/Github-Basics)
 * You are part of the AoTTG2 development team on Github
 * Please use the English language for your Visual Studio and Unity Editor, so other developers are able to assist you if needed
 * Have installed [Git LFS](https://git-lfs.github.com/)
