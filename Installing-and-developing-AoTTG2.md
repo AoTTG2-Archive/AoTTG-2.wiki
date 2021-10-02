@@ -32,7 +32,7 @@ This is purely optional, but some recommendations:
 
 1. Open Unity Hub
 2. Click on Installs
-3. Select your Unity 2020.2.X installation, and select "Add Modules"
+3. Select your Unity [VERSION](https://github.com/AoTTG-2/AoTTG-2/blob/development/ProjectSettings/ProjectVersion.txt) installation, and select "Add Modules"
 4. Assure that Mac Build Support is installed
 
 ## Cloning AoTTG2 to your Visual Studio
@@ -71,7 +71,7 @@ You have now switched to another issue branch.
 1. Open your Unity Hub
 2. Select "Add"
 3. Select the correct path to the project
-4. Select unity version "2020.2.X"
+4. Select unity [VERSION](https://github.com/AoTTG-2/AoTTG-2/blob/development/ProjectSettings/ProjectVersion.txt)
 
 Now, open AoTTG2 in Unity by clicking on the newly added project from the Unity hub. It might take several minutes to load the project.
 
